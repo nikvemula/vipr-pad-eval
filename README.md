@@ -63,5 +63,5 @@ All outputs go to `results/`. Random seed is 42 everywhere; leave-one-out has no
 
 ## AI disclosure
 
-Generative AI (Claude, Anthropic) was used to help find literature, draft report text and write these scripts.
+Generative AI (Claude, Anthropic) was used to help find literature, edit report text and help write these scripts.
 I ran all code and checked the outputs.
