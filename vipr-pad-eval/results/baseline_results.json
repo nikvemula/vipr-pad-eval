@@ -1,0 +1,42 @@
+{
+ "gray_LBP|stratified_5fold": {
+  "tn": 23,
+  "fp": 2,
+  "fn": 0,
+  "tp": 17,
+  "apcer": 0.0,
+  "bpcer": 8.0,
+  "acer": 4.0,
+  "acc": 95.23809523809524
+ },
+ "gray_LBP|leave_one_out": {
+  "tn": 22,
+  "fp": 3,
+  "fn": 0,
+  "tp": 17,
+  "apcer": 0.0,
+  "bpcer": 12.0,
+  "acer": 6.0,
+  "acc": 92.85714285714286
+ },
+ "color_LBP_6ch|stratified_5fold": {
+  "tn": 21,
+  "fp": 4,
+  "fn": 0,
+  "tp": 17,
+  "apcer": 0.0,
+  "bpcer": 16.0,
+  "acer": 8.0,
+  "acc": 90.47619047619048
+ },
+ "color_LBP_6ch|leave_one_out": {
+  "tn": 21,
+  "fp": 4,
+  "fn": 0,
+  "tp": 17,
+  "apcer": 0.0,
+  "bpcer": 16.0,
+  "acer": 8.0,
+  "acc": 90.47619047619048
+ }
+}

@@ -1,0 +1,13 @@
+digraph G {
+  rankdir=TB; nodesep=0.3; ranksep=0.28;
+  node [shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#2c3e50", fontname="Helvetica", fontsize=12, margin="0.2,0.09"];
+  edge [color="#2c3e50", arrowsize=0.7];
+  a [label="Input data: 42 face images (25 Real, 17 Fake)"];
+  b [label="Preprocessing: Haar-cascade face crop, YCbCr + HSV channel split"];
+  c [label="Feature extraction: LBP + CoALBP (3 scales) + LPQ per channel\n33,792-D vector"];
+  d [label="Training: LinearSVC (C=100), features standardized per training fold"];
+  e [label="Validation: no tuning (settings inherited from repository)"];
+  f [label="Test evaluation: stratified 5-fold and leave-one-out CV\naccuracy, precision, recall, F1, confusion matrix"];
+  g [label="Demonstration: main.py blink check + classify frame as REAL or FAKE", fillcolor="#eafaf1"];
+  a->b->c->d->e->f->g;
+}

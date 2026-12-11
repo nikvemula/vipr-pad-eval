@@ -1,0 +1,221 @@
+{
+ "results": {
+  "Stratified 5-fold|LBP + SVM": {
+   "tn": 23,
+   "fp": 2,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 8.0,
+   "acer": 4.0,
+   "acc": 95.23809523809524,
+   "auc": 0.9764705882352942,
+   "acc_ci95": [
+    83.83580403083461,
+    99.418017516449
+   ],
+   "bpcer_ci95": [
+    0.9839590018797509,
+    26.03058421052142
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true2.jpg"
+   ],
+   "accepted_fake": []
+  },
+  "Stratified 5-fold|Color LBP + SVM": {
+   "tn": 21,
+   "fp": 4,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 16.0,
+   "acer": 8.0,
+   "acc": 90.47619047619048,
+   "auc": 0.9858823529411765,
+   "acc_ci95": [
+    77.37751284472205,
+    97.34364303592396
+   ],
+   "bpcer_ci95": [
+    4.537945237170958,
+    36.082845445927205
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true17.jpg",
+    "true21.jpg",
+    "true24.jpg"
+   ],
+   "accepted_fake": []
+  },
+  "Stratified 5-fold|Full color-texture + SVM": {
+   "tn": 22,
+   "fp": 3,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 12.0,
+   "acer": 6.0,
+   "acc": 92.85714285714286,
+   "auc": 1.0,
+   "acc_ci95": [
+    80.51688018435087,
+    98.502030832929
+   ],
+   "bpcer_ci95": [
+    2.5465396647733196,
+    31.219030728623537
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true24.jpg",
+    "true25.jpg"
+   ],
+   "accepted_fake": []
+  },
+  "Leave-one-out|LBP + SVM": {
+   "tn": 22,
+   "fp": 3,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 12.0,
+   "acer": 6.0,
+   "acc": 92.85714285714286,
+   "auc": 0.9694117647058823,
+   "acc_ci95": [
+    80.51688018435087,
+    98.502030832929
+   ],
+   "bpcer_ci95": [
+    2.5465396647733196,
+    31.219030728623537
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true2.jpg",
+    "true21.jpg"
+   ],
+   "accepted_fake": []
+  },
+  "Leave-one-out|Color LBP + SVM": {
+   "tn": 21,
+   "fp": 4,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 16.0,
+   "acer": 8.0,
+   "acc": 90.47619047619048,
+   "auc": 0.9764705882352941,
+   "acc_ci95": [
+    77.37751284472205,
+    97.34364303592396
+   ],
+   "bpcer_ci95": [
+    4.537945237170958,
+    36.082845445927205
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true17.jpg",
+    "true21.jpg",
+    "true24.jpg"
+   ],
+   "accepted_fake": []
+  },
+  "Leave-one-out|Full color-texture + SVM": {
+   "tn": 23,
+   "fp": 2,
+   "fn": 0,
+   "tp": 17,
+   "apcer": 0.0,
+   "bpcer": 8.0,
+   "acer": 4.0,
+   "acc": 95.23809523809524,
+   "auc": 0.9952941176470589,
+   "acc_ci95": [
+    83.83580403083461,
+    99.418017516449
+   ],
+   "bpcer_ci95": [
+    0.9839590018797509,
+    26.03058421052142
+   ],
+   "apcer_ci95": [
+    0.0,
+    19.506432296909317
+   ],
+   "rejected_real": [
+    "true15.jpg",
+    "true24.jpg"
+   ],
+   "accepted_fake": []
+  }
+ },
+ "repeated_5fold": {
+  "LBP + SVM": {
+   "acc_mean": 93.45238095238098,
+   "acc_sd": 2.2430290096924717,
+   "acc_min": 88.0952380952381,
+   "acc_max": 97.61904761904762,
+   "acer_mean": 5.782352941176471,
+   "acer_sd": 2.3290775161261954
+  },
+  "Color LBP + SVM": {
+   "acc_mean": 90.83333333333334,
+   "acc_sd": 1.5567496226930968,
+   "acc_min": 88.0952380952381,
+   "acc_max": 92.85714285714286,
+   "acer_mean": 7.794117647058823,
+   "acer_sd": 1.4908602750967617
+  },
+  "Full color-texture + SVM": {
+   "acc_mean": 94.28571428571428,
+   "acc_sd": 1.749635530559412,
+   "acc_min": 90.47619047619048,
+   "acc_max": 97.61904761904762,
+   "acer_mean": 4.847058823529411,
+   "acer_sd": 1.521518090933546
+  }
+ },
+ "mcnemar_loo": {
+  "LBP + SVM vs Color LBP + SVM": {
+   "only_first_wrong": 1,
+   "only_second_wrong": 2,
+   "p_value": 1.0
+  },
+  "LBP + SVM vs Full color-texture + SVM": {
+   "only_first_wrong": 2,
+   "only_second_wrong": 1,
+   "p_value": 1.0
+  },
+  "Color LBP + SVM vs Full color-texture + SVM": {
+   "only_first_wrong": 2,
+   "only_second_wrong": 0,
+   "p_value": 0.5
+  }
+ }
+}

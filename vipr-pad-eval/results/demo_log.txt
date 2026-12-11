@@ -1,0 +1,3 @@
+face_detected_true.jpg     descriptor 33792-D | The face detected is: True (decision score -2.87)
+face_detected_fake.jpg     descriptor 33792-D | The face detected is: Fake (decision score +2.22)
+face_detected.jpg          descriptor 33792-D | The face detected is: True (decision score -0.73)
